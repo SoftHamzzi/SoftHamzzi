@@ -1,63 +1,78 @@
-# 😋 Introduce
+# Hamrang (SoftHamzzi)
 
-**햄랑**이라는 닉네임으로 활동하고 있는 게임 개발자입니다.
+**English** · [한국어](README.ko.md)
 
-언리얼에 대한 깊은 이해를 위해, UE5 C++ 기반으로 멀티플레이 전투 시스템을 개발하고 있습니다.
+**UE5 C++ Multiplayer Game Developer & AI-Native Game-Dev Toolmaker.**  
+I build server-authoritative multiplayer systems in Unreal Engine 5 and open-source tools that make AI-assisted game production structured, inspectable, and fast.
 
-현재는 전투 중심의 Gameplay 시스템과 
-Dedicated Server 환경에서의 동작을 깊이 이해하는 것을 목표로 하고 있습니다.
-
-> **🌿Blog: https://softhamzzi.github.io**  
-> **💼LinkedIn: https://www.linkedin.com/in/youngjin-lee-7211413b9/**
-
-> 저의 블로그에서는 **회고**를 지속적으로 작성함으로써 차별점을 두고, 이 분야에서 이름을 남기기 위해 노력하고 있습니다!
-
-## 🎯 Current Focus
-
-- Unreal Engine 5 (C++)
-- Multiplayer Replication & RPC
-- Dedicated Server Architecture
-- Combat-oriented Gameplay Design
-- Gameplay Ability System (research & implementation in progress)
-- Lag Compensation
-
-## 🎮 Main Project
-
-### Multiplayer Extraction Shooter (In Progress)
-
-> [UE5-EmploymentProj 레포지터리](https://github.com/SoftHamzzi/UE5-EmploymentProj)
-
-UE5 기반의 멀티플레이 FPS 프로젝트입니다.
-
-- Replication 기반 네트워크 개발
-- 네트워크 환경에서의 전투 반응성 개선 실험
-- Server-authoritative 구조
-- GAS 활용
-- Data-Driven 설계
-
-> 목표: 지연 환경에서도 공정하고 반응성 있는 PvP 전투 구현
-
-## 🧠 Engineering Interest
-
-저는 단순히 기능을 구현하는 것보다,
-
-- 상태 기반 설계
-- 전투의 반응성과 공정성
-- 확장 가능한 시스템 구조
-
-에 관심이 많습니다.
+[![Blog](https://img.shields.io/badge/Blog-softhamzzi.github.io-181717?style=flat-square&logo=githubpages&logoColor=white)](https://softhamzzi.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Youngjin_Lee-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youngjin-lee-7211413b9/)
+[![Email](https://img.shields.io/badge/Email-wnsgnswls1%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:wnsgnswls1@gmail.com)
+[![Demo](https://img.shields.io/badge/YouTube-SSR_Latency_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/watch?v=bh4ao6mvxRY)
 
 ---
 
-## 📂 Other Experience
+## Now Building
 
-- [Just A Dream](https://github.com/SoftHamzzi/UE5-JustADream): Unreal Engine 기반 팀 프로젝트
-- Game Jam 참가 경험
-  - [Drama Q's](https://github.com/SoftHamzzi/2026GGJ-DramaQ-s)
-- [Graduation Project](https://github.com/SoftHamzzi/PNU-24-CapstonePublic)  
-  (Unity + LLM 기반 성격 유형에 따른 반응 분석)
+- **Unannounced UE5 4-Player Co-op Indie Game** *(In Progress · Targeting Steam: Late Feb 2027)* — Server-authoritative multiplayer physics & economy game built with an AI-driven production pipeline.
+- **[GameDevHub](https://github.com/SoftHamzzi/GameDevHub)** & **[GameAssetHub](https://github.com/SoftHamzzi/GameAssetHub)** — Open-source AI game-development hub, architecture guardrails, live project dashboard, and local 3D/`.blend`/audio asset review studio with MCP integration.
 
-- 그 외(유튜브)
-  - [유데미 언리얼 C++ 학습](https://youtu.be/vf863Zse9NA)
-  - [유니티 맵 생성](https://youtu.be/_zJz7gUpRNc)
-  - [유니티 마인크래프트](https://youtu.be/p7b5OZ9Qnp0)
+---
+
+## Open-Source Tools
+
+| Project | What it solves | Stack |
+| --- | --- | --- |
+| **[GameDevHub](https://github.com/SoftHamzzi/GameDevHub)** | Central AI game-dev workflow hub: multi-engine (`UE5` / `Unity` / `Godot`) & multi-harness (`omp` / Claude Code / Codex) setup, header/asset architecture guards, live ProjectMap dashboard, and automatic `GameAssetHub` MCP wiring | `Python` `JavaScript` `MCP` |
+| **[GameAssetHub](https://github.com/SoftHamzzi/GameAssetHub)** | Zero-dependency local game-asset browser, 3D / `.blend` wireframe viewer, audio waveform deck, image crop-sketch editor, and 1-click AI/MCP review bridge | `Python` `Three.js` `MCP` |
+| **[code-mapper](https://github.com/SoftHamzzi/code-mapper)** | Generates a compact `PROJECT_CONTEXT.md` so LLMs understand a UE5 C++ codebase in one read instead of fifty | `Python` `UE5` |
+| **[MallangQuiz](https://github.com/SoftHamzzi/MallangQuiz)** | Turns personal Markdown tech notes into daily AI quizzes with spaced error-note re-testing | `JavaScript` `LLM` |
+| **[MC_TranslatePacker](https://github.com/SoftHamzzi/MC_TranslatePacker)** | Packages Minecraft modpack Korean translations into a one-click installer | `Python` |
+
+---
+
+## Game Projects
+
+| Project | Role & Engineering Highlights | Stack |
+| --- | --- | --- |
+| **Unannounced 4P Co-op Indie Game**<br>*(Steam target: Late Feb 2027)* | Solo / AI-assisted UE5 multiplayer physics economy game. Built end-to-end with server-authoritative physics sync, automated headless QA, and modular DataTable/DataAsset architecture | `UE5` `C++` `Replication` |
+| **[UE5-EmploymentProj](https://github.com/SoftHamzzi/UE5-EmploymentProj)**<br>*Multiplayer Extraction Shooter* | Solo UE5 C++ PvP prototype. Bone-level Server-Side Rewind reducing hit error from `242 cm` to `2.3 cm` at `200 ms` latency ([demo](https://youtube.com/watch?v=bh4ao6mvxRY)), GAS `LocalPredicted` abilities with local-timer cooldowns, `CMC` `CompressedFlags` sync, `FastArraySerializer` nested inventory | `UE5` `C++` `GAS` `Dedicated Server` |
+| **[UE5-JustADream](https://github.com/SoftHamzzi/UE5-JustADream)**<br>*3D Top-Down Roguelike* | Team (5) — Monster AI, animation & procedural maps. Alertness-driven Behavior Tree (`14` custom tasks), shared hit interface, MST room/corridor generator with `ULevelStreamingDynamic` | `UE5` `C++` `Behavior Tree` |
+| **[Drama Q's](https://github.com/SoftHamzzi/2026GGJ-DramaQ-s)**<br>*Global Game Jam 2026 (45h)* | Team (5) — Combat/stat core (`IEntity`), UI/shop, Animator Override Controller (`4×4` directional mask states), and Photon multiplayer migration | `Unity` `C#` `Photon` |
+| **[UE5-Pathfinding](https://github.com/SoftHamzzi/UE5-Pathfinding)** · **[Capstone](https://github.com/SoftHamzzi/PNU-24-CapstonePublic)** | UE5 C++ grid/A* pathfinding study · Team Lead on Unity + LLM digital-human personality perception research (`LangChain`, `OpenAI`, `STT/TTS`) | `UE5 C++` `Unity` `Python` `LangChain` |
+
+---
+
+## Tech Stack
+
+**Engines & Languages**  
+![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+
+**Multiplayer & Gameplay Systems**  
+![Dedicated Server](https://img.shields.io/badge/Dedicated_Server-1F2937?style=flat-square)
+![Replication & RPC](https://img.shields.io/badge/Replication_%26_RPC-1F2937?style=flat-square)
+![GAS](https://img.shields.io/badge/Gameplay_Ability_System-1F2937?style=flat-square)
+![Lag Compensation](https://img.shields.io/badge/Server--Side_Rewind-1F2937?style=flat-square)
+![Client Prediction](https://img.shields.io/badge/Client_Prediction-1F2937?style=flat-square)
+![FastArraySerializer](https://img.shields.io/badge/FastArraySerializer-1F2937?style=flat-square)
+
+**AI Production & Tooling**  
+![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
+![Multi-Agent Workflows](https://img.shields.io/badge/Multi--Agent_Workflows-111827?style=flat-square)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender_Pipeline-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Rider](https://img.shields.io/badge/Rider-000000?style=flat-square&logo=rider&logoColor=white)
+
+---
+
+## Writing & Engineering Notes
+
+- **Tech Blog ([softhamzzi.github.io](https://softhamzzi.github.io))** — `570+` posts covering *Effective C++*, *Effective Modern C++*, *Game Server Programming*, `29+` UE5 multiplayer devlogs, and a Korean translation of *GASDocumentation*.
+- **Daily Retrospectives** — `180+` structured 5F retrospectives and continuous CS/networking review automated via `MallangQuiz`.
+- **How I work** — Verify root causes directly in engine source and logs, design server-authoritative data-driven systems, and turn recurring production bottlenecks into reusable tools.
